@@ -1,0 +1,6 @@
+
+path: D:\DocDewarp_Thesis\Wrinkle Remove.v1i.yolov8 
+train: train/images
+val: train/images  # <--- FIX: Pointed to the train folder
+names:
+  0: text_line

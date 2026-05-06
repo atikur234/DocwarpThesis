@@ -1,0 +1,6 @@
+
+path: D:\DocDewarp_Thesis\datasets\thesis_data 
+train: images/train
+val: images/val
+names:
+  0: text_line
